@@ -18,7 +18,7 @@ Given passenger data (age, sex, ticket class, family size, etc.), predict whethe
 
 > Open the notebook directly in your browser (no installation needed):
 >
-> [![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/YOUR_USERNAME/decision-tree-titanic/blob/main/notebook.ipynb)
+> [![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/shrivastavashashwat111/decision-tree-titanic/blob/main/notebook.ipynb)
 
 ---
 
@@ -108,7 +108,7 @@ Optimised for **F1 score** (not raw accuracy) because of the class imbalance (38
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/decision-tree-titanic.git
+git clone https://github.com/shrivastavashashwat111/decision-tree-titanic.git
 cd decision-tree-titanic
 
 # Create a virtual environment
